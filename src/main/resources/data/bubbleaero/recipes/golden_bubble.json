@@ -1,0 +1,38 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ABC",
+  "DGE",
+  "F H"
+ ],
+ "key": {
+  "A": {
+   "item": "bubbleaero:sky_memory_orb"
+  },
+  "B": {
+   "item": "bubbleaero:leaf_memory_orb"
+  },
+  "C": {
+   "item": "bubbleaero:sun_memory_orb"
+  },
+  "D": {
+   "item": "bubbleaero:rose_memory_orb"
+  },
+  "E": {
+   "item": "bubbleaero:wave_memory_orb"
+  },
+  "F": {
+   "item": "bubbleaero:dusk_memory_orb"
+  },
+  "H": {
+   "item": "bubbleaero:dawn_memory_orb"
+  },
+  "G": {
+   "item": "bubbleaero:bubble"
+  }
+ },
+ "result": {
+  "item": "bubbleaero:golden_bubble",
+  "count": 1
+ }
+}

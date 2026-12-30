@@ -1,0 +1,9 @@
+{
+ "replace": false,
+ "values": [
+  "bubbleaero:aero_grass",
+  "bubbleaero:eco_moss",
+  "bubbleaero:bloom_grass",
+  "bubbleaero:lagoon_sand"
+ ]
+}

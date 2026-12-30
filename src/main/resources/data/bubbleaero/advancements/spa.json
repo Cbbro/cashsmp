@@ -1,0 +1,19 @@
+{
+ "parent": "bubbleaero:indoors",
+ "display": {
+  "icon": {
+   "item": "bubbleaero:spa_pod"
+  },
+  "title": "Spa Day",
+  "description": "Relax in a Spa Pod",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

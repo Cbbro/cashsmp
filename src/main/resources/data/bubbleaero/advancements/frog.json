@@ -1,0 +1,19 @@
+{
+ "parent": "bubbleaero:grove",
+ "display": {
+  "icon": {
+   "item": "bubbleaero:leaf_lamp"
+  },
+  "title": "Leap Frog",
+  "description": "Tap an Eco Frog",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=y": {
+   "model": "bubbleaero:block/eco_bamboo"
+  },
+  "axis=x": {
+   "model": "bubbleaero:block/eco_bamboo",
+   "x": 90,
+   "y": 90
+  },
+  "axis=z": {
+   "model": "bubbleaero:block/eco_bamboo",
+   "x": 90
+  }
+ }
+}

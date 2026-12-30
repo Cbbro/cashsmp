@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cross",
+ "textures": {
+  "cross": "bubbleaero:block/pink_puff"
+ },
+ "render_type": "minecraft:cutout"
+}

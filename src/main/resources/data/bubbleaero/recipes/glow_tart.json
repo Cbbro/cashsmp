@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:wheat"
+  },
+  {
+   "item": "bubbleaero:glow_gel"
+  },
+  {
+   "item": "bubbleaero:glow_fern"
+  }
+ ],
+ "result": {
+  "item": "bubbleaero:glow_tart",
+  "count": 1
+ }
+}

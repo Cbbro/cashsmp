@@ -1,0 +1,28 @@
+{
+ "parent": "bubbleaero:meadow",
+ "display": {
+  "icon": {
+   "item": "bubbleaero:lucky_clover"
+  },
+  "title": "Lucky You",
+  "description": "Pick a Lucky Clover",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "bubbleaero:lucky_clover"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

@@ -3,8 +3,12 @@
  "generator": {
   "type": "bubbleaero:aero",
   "biome_source": {
-   "type": "minecraft:fixed",
-   "biome": "bubbleaero:meadow"
+   "type": "bubbleaero:aero",
+   "meadow": "bubbleaero:meadow",
+   "metropolis": "bubbleaero:metropolis",
+   "lagoon": "bubbleaero:lagoon",
+   "grove": "bubbleaero:grove",
+   "bloom": "bubbleaero:bloom"
   }
  }
 }

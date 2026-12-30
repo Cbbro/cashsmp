@@ -1,0 +1,19 @@
+{
+ "parent": "bubbleaero:metropolis",
+ "display": {
+  "icon": {
+   "item": "bubbleaero:chrome_block"
+  },
+  "title": "Top Floor",
+  "description": "Climb to a tower rooftop",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

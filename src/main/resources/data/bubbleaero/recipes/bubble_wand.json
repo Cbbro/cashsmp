@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " F ",
+  " C ",
+  "C  "
+ ],
+ "key": {
+  "F": {
+   "item": "bubbleaero:fluff"
+  },
+  "C": {
+   "item": "bubbleaero:chrome_block"
+  }
+ },
+ "result": {
+  "item": "bubbleaero:bubble_wand",
+  "count": 1
+ }
+}

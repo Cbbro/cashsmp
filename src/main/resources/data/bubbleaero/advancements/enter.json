@@ -1,0 +1,19 @@
+{
+ "parent": "bubbleaero:root",
+ "display": {
+  "icon": {
+   "item": "bubbleaero:bubble"
+  },
+  "title": "Pop In",
+  "description": "Travel to the Aero world",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

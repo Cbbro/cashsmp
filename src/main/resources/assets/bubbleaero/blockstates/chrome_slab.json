@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "bubbleaero:block/chrome_slab"
+  },
+  "type=top": {
+   "model": "bubbleaero:block/chrome_slab_top"
+  },
+  "type=double": {
+   "model": "bubbleaero:block/chrome_slab_double"
+  }
+ }
+}

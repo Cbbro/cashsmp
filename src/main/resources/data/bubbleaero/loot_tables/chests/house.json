@@ -1,0 +1,235 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 4,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "bubbleaero:aqua_soda",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3,
+        "type": "minecraft:uniform"
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "bubbleaero:bubble_tea",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3,
+        "type": "minecraft:uniform"
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "bubbleaero:peach_fizz",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3,
+        "type": "minecraft:uniform"
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "bubbleaero:melon_smoothie",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3,
+        "type": "minecraft:uniform"
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "bubbleaero:lime_jelly",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3,
+        "type": "minecraft:uniform"
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "bubbleaero:cloud_candy",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3,
+        "type": "minecraft:uniform"
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "bubbleaero:sunfruit",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3,
+        "type": "minecraft:uniform"
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "bubbleaero:star_donut",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3,
+        "type": "minecraft:uniform"
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "bubbleaero:glow_tart",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3,
+        "type": "minecraft:uniform"
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "bubbleaero:lagoon_roll",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3,
+        "type": "minecraft:uniform"
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "bubbleaero:bamboo_bun",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3,
+        "type": "minecraft:uniform"
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "bubbleaero:rainbow_sherbet",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3,
+        "type": "minecraft:uniform"
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "bubbleaero:aero_coin",
+     "weight": 15,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3,
+        "type": "minecraft:uniform"
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:fishing_rod",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1,
+        "type": "minecraft:uniform"
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "bubbleaero:glow_gel",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3,
+        "type": "minecraft:uniform"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

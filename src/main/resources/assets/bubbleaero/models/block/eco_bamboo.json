@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "end": "bubbleaero:block/eco_bamboo",
+  "side": "bubbleaero:block/eco_bamboo"
+ }
+}

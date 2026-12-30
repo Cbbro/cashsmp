@@ -1,0 +1,46 @@
+{
+ "has_precipitation": false,
+ "temperature": 0.8,
+ "downfall": 0.4,
+ "effects": {
+  "sky_color": 3108824,
+  "fog_color": 12574975,
+  "water_color": 3188976,
+  "water_fog_color": 683161,
+  "grass_color": 7393376,
+  "foliage_color": 7393376
+ },
+ "spawners": {
+  "ambient": [
+   {
+    "type": "bubbleaero:sky_jelly",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 3
+   },
+   {
+    "type": "bubbleaero:bubble_sprite",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 3
+   },
+   {
+    "type": "bubbleaero:cloud_whale",
+    "weight": 2,
+    "minCount": 1,
+    "maxCount": 1
+   }
+  ],
+  "creature": [
+   {
+    "type": "bubbleaero:helper_bot",
+    "weight": 8,
+    "minCount": 1,
+    "maxCount": 3
+   }
+  ]
+ },
+ "spawn_costs": {},
+ "carvers": {},
+ "features": []
+}

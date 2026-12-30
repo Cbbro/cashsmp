@@ -1,0 +1,28 @@
+{
+ "display": {
+  "icon": {
+   "item": "bubbleaero:bubble"
+  },
+  "title": "Bubble Aero",
+  "description": "30 things to do. Right click a Bubble!",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false,
+  "background": "bubbleaero:textures/block/sky_tile.png"
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "bubbleaero:bubble"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

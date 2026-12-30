@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=y": {
+   "model": "bubbleaero:block/bloom_log"
+  },
+  "axis=x": {
+   "model": "bubbleaero:block/bloom_log",
+   "x": 90,
+   "y": 90
+  },
+  "axis=z": {
+   "model": "bubbleaero:block/bloom_log",
+   "x": 90
+  }
+ }
+}

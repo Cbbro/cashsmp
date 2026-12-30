@@ -1,0 +1,19 @@
+{
+ "parent": "bubbleaero:grove",
+ "display": {
+  "icon": {
+   "item": "bubbleaero:glow_gel"
+  },
+  "title": "Slow And Glowy",
+  "description": "Collect gel from a Glow Snail",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

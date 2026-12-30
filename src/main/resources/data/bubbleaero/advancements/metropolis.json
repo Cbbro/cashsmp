@@ -1,0 +1,26 @@
+{
+ "parent": "bubbleaero:enter",
+ "display": {
+  "icon": {
+   "item": "bubbleaero:tower_glass"
+  },
+  "title": "City Lights",
+  "description": "Visit the Glass Metropolis (north)",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": {
+     "location": {
+      "biome": "bubbleaero:metropolis"
+     }
+    }
+   }
+  }
+ }
+}

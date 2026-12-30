@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "GGG",
+  "CCC"
+ ],
+ "key": {
+  "G": {
+   "item": "bubbleaero:glow_gel"
+  },
+  "C": {
+   "item": "bubbleaero:chrome_block"
+  }
+ },
+ "result": {
+  "item": "bubbleaero:bounce_pad",
+  "count": 1
+ }
+}

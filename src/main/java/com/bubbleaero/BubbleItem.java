@@ -1,5 +1,6 @@
 package com.bubbleaero;
 
+import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.resources.ResourceKey;
@@ -15,7 +16,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 
-/** Right click: go to the Aero dimension. Right click again there: go back. */
+/** Right click: go to the Aero world. Right click again there: go back. */
 public class BubbleItem extends Item {
     public static final ResourceKey<Level> AERO = ResourceKey.create(Registries.DIMENSION,
             new ResourceLocation(BubbleAero.MODID, "aero"));
@@ -28,13 +29,10 @@ public class BubbleItem extends Item {
     @Override
     public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
         ItemStack stack = player.getItemInHand(hand);
-        if (player instanceof ServerPlayer serverPlayer && !player.isPassenger()) {
+        if (player instanceof ServerPlayer p && !player.isPassenger()) {
             player.getCooldowns().addCooldown(this, 60);
-            if (level.dimension() == AERO) {
-                goBack(serverPlayer);
-            } else {
-                goToAero(serverPlayer);
-            }
+            if (level.dimension() == AERO) goBack(p);
+            else goToAero(p);
         }
         return InteractionResultHolder.sidedSuccess(stack, level.isClientSide());
     }
@@ -52,7 +50,15 @@ public class BubbleItem extends Item {
         persisted.put(RETURN_TAG, back);
         player.getPersistentData().put(Player.PERSISTED_NBT_TAG, persisted);
 
-        send(player, target, 0.5, AeroChunkGenerator.groundHeight(0, 0) + 1, 0.5);
+        // find free space, in case something was built on the arrival point
+        BlockPos.MutableBlockPos pos = new BlockPos.MutableBlockPos(0, AeroChunkGenerator.groundHeight(0, 0) + 1, 0);
+        target.getChunk(0, 0);
+        while (pos.getY() < 250 && (!target.getBlockState(pos).getCollisionShape(target, pos).isEmpty()
+                || !target.getBlockState(pos.above()).getCollisionShape(target, pos.above()).isEmpty())) {
+            pos.move(0, 1, 0);
+        }
+        send(player, target, 0.5, pos.getY(), 0.5);
+        Goals.award(player, "enter");
     }
 
     private void goBack(ServerPlayer player) {

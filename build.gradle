@@ -4,12 +4,18 @@ plugins {
 }
 
 group = 'com.bubbleaero'
-version = '1.0.0'
+version = '2.0.0'
 base { archivesName = 'bubbleaero-forge-1.20.1' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
 
 minecraft {
     mappings channel: 'official', version: '1.20.1'
+    runs {
+        server {
+            workingDirectory project.file('run')
+            mods { bubbleaero { source sourceSets.main } }
+        }
+    }
 }
 
 dependencies {

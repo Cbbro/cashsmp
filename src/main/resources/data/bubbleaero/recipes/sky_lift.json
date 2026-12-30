@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "FFF",
+  "CCC"
+ ],
+ "key": {
+  "F": {
+   "item": "bubbleaero:fluff"
+  },
+  "C": {
+   "item": "bubbleaero:chrome_block"
+  }
+ },
+ "result": {
+  "item": "bubbleaero:sky_lift",
+  "count": 1
+ }
+}

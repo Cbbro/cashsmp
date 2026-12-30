@@ -1,0 +1,19 @@
+{
+ "parent": "bubbleaero:indoors",
+ "display": {
+  "icon": {
+   "item": "bubbleaero:bubble_maker"
+  },
+  "title": "Bubble Party",
+  "description": "Use a Bubble Maker",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

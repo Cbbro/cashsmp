@@ -1,0 +1,111 @@
+package com.bubbleaero;
+
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.material.MapColor;
+import net.minecraftforge.common.ForgeSpawnEggItem;
+
+import static com.bubbleaero.ModContent.*;
+
+class GeneratedContent {
+    static void blocks() {
+        block("glossy_tile", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GLASS)));
+        block("aqua_tile", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GLASS)));
+        block("lime_tile", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GLASS)));
+        block("sky_tile", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GLASS)));
+        block("pink_tile", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GLASS)));
+        block("orange_tile", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GLASS)));
+        block("violet_tile", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GLASS)));
+        block("aqua_glass", () -> new GlassBlock(props(MapColor.COLOR_LIGHT_BLUE, SoundType.GLASS).noOcclusion()));
+        block("lime_glass", () -> new GlassBlock(props(MapColor.COLOR_LIGHT_BLUE, SoundType.GLASS).noOcclusion()));
+        block("pink_glass", () -> new GlassBlock(props(MapColor.COLOR_LIGHT_BLUE, SoundType.GLASS).noOcclusion()));
+        block("sunset_glass", () -> new GlassBlock(props(MapColor.COLOR_LIGHT_BLUE, SoundType.GLASS).noOcclusion()));
+        block("violet_glass", () -> new GlassBlock(props(MapColor.COLOR_LIGHT_BLUE, SoundType.GLASS).noOcclusion()));
+        block("tower_glass", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GLASS)));
+        block("chrome_block", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GLASS)));
+        block("chrome_stairs", () -> new StairBlock(() -> get("chrome_block").defaultBlockState(), props(MapColor.COLOR_CYAN, SoundType.GLASS)));
+        block("chrome_slab", () -> new SlabBlock(props(MapColor.COLOR_CYAN, SoundType.GLASS)));
+        block("gloss_chair", () -> new StairBlock(() -> get("glossy_tile").defaultBlockState(), props(MapColor.COLOR_CYAN, SoundType.GLASS)));
+        block("gloss_table", () -> new SlabBlock(props(MapColor.COLOR_CYAN, SoundType.GLASS)));
+        block("jelly_lamp", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GLASS).lightLevel(s -> 13)));
+        block("aero_console", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GLASS).lightLevel(s -> 13)));
+        block("orb_lamp", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GLASS).lightLevel(s -> 13)));
+        block("sunset_lantern", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GLASS).lightLevel(s -> 13)));
+        block("leaf_lamp", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GLASS).lightLevel(s -> 13)));
+        block("neon_block", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GLASS).lightLevel(s -> 13)));
+        block("aurora_block", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GLASS).lightLevel(s -> 13)));
+        block("aquarium_block", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GLASS).lightLevel(s -> 13)));
+        block("pearl_block", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GLASS).lightLevel(s -> 13)));
+        block("cloud_block", () -> new FunBlock(FunBlock.Kind.CLOUD, props(MapColor.SNOW, SoundType.WOOL)));
+        block("pink_cloud", () -> new FunBlock(FunBlock.Kind.CLOUD, props(MapColor.SNOW, SoundType.WOOL)));
+        block("gold_cloud", () -> new FunBlock(FunBlock.Kind.CLOUD, props(MapColor.SNOW, SoundType.WOOL).lightLevel(s -> 8)));
+        block("lavender_cloud", () -> new FunBlock(FunBlock.Kind.CLOUD, props(MapColor.SNOW, SoundType.WOOL)));
+        block("mint_cloud", () -> new FunBlock(FunBlock.Kind.CLOUD, props(MapColor.SNOW, SoundType.WOOL)));
+        block("rainbow_block", () -> new FunBlock(FunBlock.Kind.CLOUD, props(MapColor.SNOW, SoundType.WOOL).lightLevel(s -> 10)));
+        block("aero_grass", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GRASS)));
+        block("lagoon_sand", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GRASS)));
+        block("eco_moss", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GRASS)));
+        block("bloom_grass", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GRASS)));
+        block("aero_log", () -> new RotatedPillarBlock(props(MapColor.WOOD, SoundType.WOOD)));
+        block("eco_bamboo", () -> new RotatedPillarBlock(props(MapColor.WOOD, SoundType.WOOD)));
+        block("bloom_log", () -> new RotatedPillarBlock(props(MapColor.WOOD, SoundType.WOOD)));
+        block("aero_leaves", () -> new LeavesBlock(props(MapColor.PLANT, SoundType.GRASS).noOcclusion()));
+        block("bloom_leaves", () -> new LeavesBlock(props(MapColor.PLANT, SoundType.GRASS).noOcclusion()));
+        block("sunfruit_leaves", () -> new LeavesBlock(props(MapColor.PLANT, SoundType.GRASS).noOcclusion()));
+        block("glow_coral", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GLASS).lightLevel(s -> 9)));
+        block("bubble_tulip", () -> new FlowerBlock(() -> MobEffects.MOVEMENT_SPEED, 5, props(MapColor.PLANT, SoundType.GRASS).noCollission().instabreak().noOcclusion()));
+        block("aqua_daisy", () -> new FlowerBlock(() -> MobEffects.MOVEMENT_SPEED, 5, props(MapColor.PLANT, SoundType.GRASS).noCollission().instabreak().noOcclusion()));
+        block("sun_orchid", () -> new FlowerBlock(() -> MobEffects.MOVEMENT_SPEED, 5, props(MapColor.PLANT, SoundType.GRASS).noCollission().instabreak().noOcclusion()));
+        block("glow_fern", () -> new FlowerBlock(() -> MobEffects.MOVEMENT_SPEED, 5, props(MapColor.PLANT, SoundType.GRASS).lightLevel(s -> 4).noCollission().instabreak().noOcclusion()));
+        block("pink_puff", () -> new FlowerBlock(() -> MobEffects.MOVEMENT_SPEED, 5, props(MapColor.PLANT, SoundType.GRASS).noCollission().instabreak().noOcclusion()));
+        block("lucky_clover", () -> new FlowerBlock(() -> MobEffects.MOVEMENT_SPEED, 5, props(MapColor.PLANT, SoundType.GRASS).noCollission().instabreak().noOcclusion()));
+        block("sky_lift", () -> new FunBlock(FunBlock.Kind.LIFT, props(MapColor.COLOR_CYAN, SoundType.METAL).lightLevel(s -> 10)));
+        block("bounce_pad", () -> new FunBlock(FunBlock.Kind.BOUNCE, props(MapColor.COLOR_CYAN, SoundType.METAL)));
+        block("speed_track", () -> new FunBlock(FunBlock.Kind.SPEED, props(MapColor.COLOR_CYAN, SoundType.METAL)));
+        block("wish_fountain", () -> new FunBlock(FunBlock.Kind.FOUNTAIN, props(MapColor.COLOR_CYAN, SoundType.METAL).lightLevel(s -> 8)));
+        block("chime_block", () -> new FunBlock(FunBlock.Kind.CHIME, props(MapColor.COLOR_CYAN, SoundType.GLASS)));
+        block("prize_machine", () -> new FunBlock(FunBlock.Kind.PRIZE, props(MapColor.COLOR_CYAN, SoundType.METAL).lightLevel(s -> 7)));
+        block("bubble_maker", () -> new FunBlock(FunBlock.Kind.BUBBLER, props(MapColor.COLOR_CYAN, SoundType.METAL)));
+        block("vending_machine", () -> new FunBlock(FunBlock.Kind.VENDING, props(MapColor.COLOR_CYAN, SoundType.METAL).lightLevel(s -> 9)));
+        block("spa_pod", () -> new FunBlock(FunBlock.Kind.SPA, props(MapColor.COLOR_CYAN, SoundType.METAL).lightLevel(s -> 6)));
+    }
+
+    static void items() {
+        item("aqua_soda", () -> new SnackItem(food(2, MobEffects.MOVEMENT_SPEED, 1200, 1), true));
+        item("bubble_tea", () -> new SnackItem(food(4, MobEffects.JUMP, 1200, 2), true));
+        item("peach_fizz", () -> new SnackItem(food(3, MobEffects.DIG_SPEED, 1800, 1), true));
+        item("melon_smoothie", () -> new SnackItem(food(5, MobEffects.REGENERATION, 200, 1), true));
+        item("lime_jelly", () -> new SnackItem(food(4, MobEffects.SLOW_FALLING, 900, 0), false));
+        item("cloud_candy", () -> new SnackItem(food(3, MobEffects.SLOW_FALLING, 1800, 0), false));
+        item("sunfruit", () -> new SnackItem(food(5, MobEffects.ABSORPTION, 1200, 1), false));
+        item("star_donut", () -> new SnackItem(food(6, MobEffects.LUCK, 2400, 0), false));
+        item("glow_tart", () -> new SnackItem(food(6, MobEffects.NIGHT_VISION, 2400, 0), false));
+        item("lagoon_roll", () -> new SnackItem(food(5, MobEffects.WATER_BREATHING, 2400, 0), false));
+        item("bamboo_bun", () -> new SnackItem(food(7, MobEffects.DAMAGE_RESISTANCE, 900, 0), false));
+        item("rainbow_sherbet", () -> new SnackItem(food(4, MobEffects.FIRE_RESISTANCE, 2400, 0), false));
+        item("aero_coin", () -> new Item(new Item.Properties()));
+        item("fluff", () -> new Item(new Item.Properties()));
+        item("glow_gel", () -> new Item(new Item.Properties()));
+        item("bubble", () -> new BubbleItem(new Item.Properties().stacksTo(1)));
+        item("bubble_wand", () -> new ToolItem(new Item.Properties().stacksTo(1), false));
+        item("golden_bubble", () -> new ToolItem(new Item.Properties().stacksTo(1), true));
+        item("sky_memory_orb", () -> new Item(new Item.Properties()));
+        item("leaf_memory_orb", () -> new Item(new Item.Properties()));
+        item("sun_memory_orb", () -> new Item(new Item.Properties()));
+        item("rose_memory_orb", () -> new Item(new Item.Properties()));
+        item("wave_memory_orb", () -> new Item(new Item.Properties()));
+        item("dusk_memory_orb", () -> new Item(new Item.Properties()));
+        item("dawn_memory_orb", () -> new Item(new Item.Properties()));
+        item("butterfly_spawn_egg", () -> new ForgeSpawnEggItem(EntityTypes.BUTTERFLY, 1731839, 1054768, new Item.Properties()));
+        item("sky_jelly_spawn_egg", () -> new ForgeSpawnEggItem(EntityTypes.SKY_JELLY, 8449279, 16777215, new Item.Properties()));
+        item("bubble_sprite_spawn_egg", () -> new ForgeSpawnEggItem(EntityTypes.BUBBLE_SPRITE, 13167871, 2115712, new Item.Properties()));
+        item("cloud_whale_spawn_egg", () -> new ForgeSpawnEggItem(EntityTypes.CLOUD_WHALE, 7321855, 15792895, new Item.Properties()));
+        item("glass_koi_spawn_egg", () -> new ForgeSpawnEggItem(EntityTypes.GLASS_KOI, 16744512, 16777215, new Item.Properties()));
+        item("aero_dolphin_spawn_egg", () -> new ForgeSpawnEggItem(EntityTypes.AERO_DOLPHIN, 4245736, 15269887, new Item.Properties()));
+        item("eco_frog_spawn_egg", () -> new ForgeSpawnEggItem(EntityTypes.ECO_FROG, 5298240, 16318304, new Item.Properties()));
+        item("helper_bot_spawn_egg", () -> new ForgeSpawnEggItem(EntityTypes.HELPER_BOT, 15791871, 2148607, new Item.Properties()));
+        item("fluff_bunny_spawn_egg", () -> new ForgeSpawnEggItem(EntityTypes.FLUFF_BUNNY, 16777215, 16751824, new Item.Properties()));
+        item("glow_snail_spawn_egg", () -> new ForgeSpawnEggItem(EntityTypes.GLOW_SNAIL, 7401680, 9457888, new Item.Properties()));
+    }
+}

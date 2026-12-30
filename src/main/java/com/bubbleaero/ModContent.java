@@ -1,32 +1,29 @@
 package com.bubbleaero;
 
-import com.bubbleaero.entity.BubbleSprite;
-import com.bubbleaero.entity.FloatingCreature;
 import com.mojang.serialization.Codec;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectInstance;
-import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.EntityType;
-import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.biome.BiomeSource;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.GlassBlock;
-import net.minecraft.world.level.block.LeavesBlock;
-import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.chunk.ChunkGenerator;
 import net.minecraft.world.level.material.MapColor;
-import net.minecraftforge.common.ForgeSpawnEggItem;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 
+import java.util.LinkedHashMap;
+import java.util.Map;
 import java.util.function.Supplier;
 
 public class ModContent {
@@ -36,55 +33,53 @@ public class ModContent {
     public static final DeferredRegister<EntityType<?>> ENTITIES = DeferredRegister.create(ForgeRegistries.ENTITY_TYPES, ID);
     public static final DeferredRegister<CreativeModeTab> TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, ID);
     public static final DeferredRegister<Codec<? extends ChunkGenerator>> GENERATORS = DeferredRegister.create(Registries.CHUNK_GENERATOR, ID);
+    public static final DeferredRegister<Codec<? extends BiomeSource>> BIOME_SOURCES = DeferredRegister.create(Registries.BIOME_SOURCE, ID);
 
-    private static BlockBehaviour.Properties props(MapColor color, SoundType sound) {
+    private static final Map<String, RegistryObject<Block>> BLOCK_MAP = new LinkedHashMap<>();
+    private static final Map<String, RegistryObject<Item>> ITEM_MAP = new LinkedHashMap<>();
+
+    public static Block get(String name) {
+        return BLOCK_MAP.get(name).get();
+    }
+
+    public static BlockState state(String name) {
+        return get(name).defaultBlockState();
+    }
+
+    public static Item itemOf(String name) {
+        RegistryObject<Item> item = ITEM_MAP.get(name);
+        return item != null ? item.get() : get(name).asItem();
+    }
+
+    static BlockBehaviour.Properties props(MapColor color, SoundType sound) {
         return BlockBehaviour.Properties.of().mapColor(color).strength(0.8F).sound(sound);
     }
 
-    private static RegistryObject<Block> block(String name, Supplier<Block> supplier) {
+    static void block(String name, Supplier<Block> supplier) {
         RegistryObject<Block> block = BLOCKS.register(name, supplier);
+        BLOCK_MAP.put(name, block);
         ITEMS.register(name, () -> new BlockItem(block.get(), new Item.Properties()));
-        return block;
     }
 
-    public static final RegistryObject<Block> AERO_GRASS = block("aero_grass", () -> new Block(props(MapColor.GRASS, SoundType.GRASS)));
-    public static final RegistryObject<Block> GLOSSY_TILE = block("glossy_tile", () -> new Block(props(MapColor.SNOW, SoundType.STONE).friction(0.8F)));
-    public static final RegistryObject<Block> CHROME = block("chrome_block", () -> new Block(props(MapColor.METAL, SoundType.METAL)));
-    public static final RegistryObject<Block> TOWER_GLASS = block("tower_glass", () -> new Block(props(MapColor.COLOR_LIGHT_BLUE, SoundType.GLASS)));
-    public static final RegistryObject<Block> AQUA_GLASS = block("aqua_glass", () -> new GlassBlock(props(MapColor.COLOR_CYAN, SoundType.GLASS).noOcclusion()));
-    public static final RegistryObject<Block> JELLY_LAMP = block("jelly_lamp", () -> new Block(props(MapColor.COLOR_CYAN, SoundType.GLASS).lightLevel(s -> 15)));
-    public static final RegistryObject<Block> AERO_CONSOLE = block("aero_console", () -> new Block(props(MapColor.COLOR_LIGHT_GREEN, SoundType.GLASS).lightLevel(s -> 12)));
-    public static final RegistryObject<Block> CLOUD = block("cloud_block", () -> new CloudBlock(props(MapColor.SNOW, SoundType.WOOL)));
-    public static final RegistryObject<Block> AERO_LOG = block("aero_log", () -> new RotatedPillarBlock(props(MapColor.WOOD, SoundType.WOOD)));
-    public static final RegistryObject<Block> AERO_LEAVES = block("aero_leaves", () -> new LeavesBlock(props(MapColor.PLANT, SoundType.GRASS).noOcclusion()));
+    static void item(String name, Supplier<Item> supplier) {
+        ITEM_MAP.put(name, ITEMS.register(name, supplier));
+    }
 
-    public static final RegistryObject<Item> BUBBLE = ITEMS.register("bubble", () -> new BubbleItem(new Item.Properties().stacksTo(1)));
-    public static final RegistryObject<Item> AQUA_SODA = ITEMS.register("aqua_soda", () -> new SodaItem(new Item.Properties().food(
-            new FoodProperties.Builder().nutrition(2).saturationMod(0.3F).alwaysEat()
-                    .effect(() -> new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 1200, 1), 1.0F)
-                    .effect(() -> new MobEffectInstance(MobEffects.JUMP, 1200, 1), 1.0F)
-                    .build())));
+    static Item.Properties food(int nutrition, MobEffect effect, int ticks, int amplifier) {
+        return new Item.Properties().food(new FoodProperties.Builder().nutrition(nutrition).saturationMod(0.5F)
+                .alwaysEat().effect(() -> new MobEffectInstance(effect, ticks, amplifier), 1.0F).build());
+    }
 
-    public static final RegistryObject<EntityType<FloatingCreature>> BUTTERFLY = ENTITIES.register("butterfly",
-            () -> EntityType.Builder.<FloatingCreature>of(FloatingCreature::new, MobCategory.AMBIENT).sized(0.6F, 0.4F).build(ID + ":butterfly"));
-    public static final RegistryObject<EntityType<FloatingCreature>> SKY_JELLY = ENTITIES.register("sky_jelly",
-            () -> EntityType.Builder.<FloatingCreature>of(FloatingCreature::new, MobCategory.AMBIENT).sized(0.8F, 1.0F).build(ID + ":sky_jelly"));
-    public static final RegistryObject<EntityType<BubbleSprite>> BUBBLE_SPRITE = ENTITIES.register("bubble_sprite",
-            () -> EntityType.Builder.<BubbleSprite>of(BubbleSprite::new, MobCategory.AMBIENT).sized(0.8F, 0.8F).build(ID + ":bubble_sprite"));
-
-    public static final RegistryObject<Item> BUTTERFLY_EGG = ITEMS.register("butterfly_spawn_egg",
-            () -> new ForgeSpawnEggItem(BUTTERFLY, 0x1565FF, 0x101830, new Item.Properties()));
-    public static final RegistryObject<Item> SKY_JELLY_EGG = ITEMS.register("sky_jelly_spawn_egg",
-            () -> new ForgeSpawnEggItem(SKY_JELLY, 0x7FF6FF, 0xFFFFFF, new Item.Properties()));
-    public static final RegistryObject<Item> BUBBLE_SPRITE_EGG = ITEMS.register("bubble_sprite_spawn_egg",
-            () -> new ForgeSpawnEggItem(BUBBLE_SPRITE, 0xCFF4FF, 0x59B8FF, new Item.Properties()));
-
-    public static final RegistryObject<CreativeModeTab> TAB = TABS.register("main", () -> CreativeModeTab.builder()
-            .title(Component.translatable("itemGroup.bubbleaero"))
-            .icon(() -> new ItemStack(BUBBLE.get()))
-            .displayItems((params, out) -> ITEMS.getEntries().forEach(item -> out.accept(item.get())))
-            .build());
-
-    public static final RegistryObject<Codec<? extends ChunkGenerator>> AERO_GENERATOR =
-            GENERATORS.register("aero", () -> AeroChunkGenerator.CODEC);
+    static void init() {
+        GeneratedContent.blocks();
+        EntityTypes.init();
+        GeneratedContent.items();
+        TABS.register("main", () -> CreativeModeTab.builder()
+                .title(Component.translatable("itemGroup.bubbleaero"))
+                .icon(() -> new ItemStack(itemOf("bubble")))
+                .displayItems((params, out) -> ITEMS.getEntries().forEach(i -> out.accept(i.get())))
+                .build());
+        GENERATORS.register("aero", () -> AeroChunkGenerator.CODEC);
+        BIOME_SOURCES.register("aero", () -> AeroBiomeSource.CODEC);
+    }
 }

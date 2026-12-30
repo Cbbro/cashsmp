@@ -1,0 +1,19 @@
+{
+ "parent": "bubbleaero:metropolis",
+ "display": {
+  "icon": {
+   "item": "bubbleaero:speed_track"
+  },
+  "title": "Zoom",
+  "description": "Run along a Speed Track",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cross",
+ "textures": {
+  "cross": "bubbleaero:block/bubble_tulip"
+ },
+ "render_type": "minecraft:cutout"
+}

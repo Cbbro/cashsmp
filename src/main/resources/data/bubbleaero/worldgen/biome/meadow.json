@@ -8,25 +8,45 @@
   "water_color": 2279400,
   "water_fog_color": 683161,
   "grass_color": 8380446,
-  "foliage_color": 6279216
+  "foliage_color": 8380446
  },
  "spawners": {
   "ambient": [
    {
     "type": "bubbleaero:butterfly",
     "weight": 10,
-    "minCount": 2,
-    "maxCount": 4
-   },
-   {
-    "type": "bubbleaero:sky_jelly",
-    "weight": 5,
     "minCount": 1,
-    "maxCount": 2
+    "maxCount": 3
    },
    {
     "type": "bubbleaero:bubble_sprite",
     "weight": 6,
+    "minCount": 1,
+    "maxCount": 3
+   },
+   {
+    "type": "bubbleaero:cloud_whale",
+    "weight": 2,
+    "minCount": 1,
+    "maxCount": 1
+   }
+  ],
+  "creature": [
+   {
+    "type": "bubbleaero:eco_frog",
+    "weight": 12,
+    "minCount": 1,
+    "maxCount": 3
+   },
+   {
+    "type": "bubbleaero:helper_bot",
+    "weight": 8,
+    "minCount": 1,
+    "maxCount": 3
+   },
+   {
+    "type": "bubbleaero:fluff_bunny",
+    "weight": 12,
     "minCount": 1,
     "maxCount": 3
    }

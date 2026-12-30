@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cross",
+ "textures": {
+  "cross": "bubbleaero:block/sun_orchid"
+ },
+ "render_type": "minecraft:cutout"
+}

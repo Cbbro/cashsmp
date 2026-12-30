@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "bubbleaero:block/gloss_table"
+  },
+  "type=top": {
+   "model": "bubbleaero:block/gloss_table_top"
+  },
+  "type=double": {
+   "model": "bubbleaero:block/gloss_table_double"
+  }
+ }
+}

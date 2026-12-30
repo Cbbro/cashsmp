@@ -1,0 +1,28 @@
+{
+ "parent": "bubbleaero:orb",
+ "display": {
+  "icon": {
+   "item": "bubbleaero:golden_bubble"
+  },
+  "title": "Perfect World",
+  "description": "Craft the Golden Bubble from all 7 orbs",
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "bubbleaero:golden_bubble"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "parent": "bubbleaero:cloud",
+ "display": {
+  "icon": {
+   "item": "bubbleaero:sky_memory_orb"
+  },
+  "title": "Old Memories",
+  "description": "Find a Memory Orb hidden in a cloud",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "bubbleaero:sky_memory_orb",
+       "bubbleaero:leaf_memory_orb",
+       "bubbleaero:sun_memory_orb",
+       "bubbleaero:rose_memory_orb",
+       "bubbleaero:wave_memory_orb",
+       "bubbleaero:dusk_memory_orb",
+       "bubbleaero:dawn_memory_orb"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "parent": "bubbleaero:enter",
+ "display": {
+  "icon": {
+   "item": "bubbleaero:wish_fountain"
+  },
+  "title": "Make A Wish",
+  "description": "Toss a coin in a Wish Fountain",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

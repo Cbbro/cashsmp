@@ -1,0 +1,19 @@
+{
+ "parent": "bubbleaero:enter",
+ "display": {
+  "icon": {
+   "item": "bubbleaero:sky_lift"
+  },
+  "title": "Head In The Clouds",
+  "description": "Ride a Sky Lift up to a cloud",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

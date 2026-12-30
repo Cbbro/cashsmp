@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "end": "bubbleaero:block/bloom_log",
+  "side": "bubbleaero:block/bloom_log"
+ }
+}

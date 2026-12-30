@@ -1,0 +1,8 @@
+{
+ "replace": false,
+ "values": [
+  "bubbleaero:aero_leaves",
+  "bubbleaero:bloom_leaves",
+  "bubbleaero:sunfruit_leaves"
+ ]
+}

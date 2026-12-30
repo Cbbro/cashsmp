@@ -1,0 +1,19 @@
+{
+ "parent": "bubbleaero:cloud",
+ "display": {
+  "icon": {
+   "item": "bubbleaero:cloud_block"
+  },
+  "title": "Sky Cruise",
+  "description": "Ride a Cloud Whale",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

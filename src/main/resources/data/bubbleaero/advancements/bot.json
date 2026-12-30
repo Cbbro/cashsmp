@@ -1,0 +1,19 @@
+{
+ "parent": "bubbleaero:metropolis",
+ "display": {
+  "icon": {
+   "item": "bubbleaero:aero_coin"
+  },
+  "title": "Customer Service",
+  "description": "Pay a Helper Bot one Aero Coin",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "parent": "bubbleaero:meadow",
+ "display": {
+  "icon": {
+   "item": "bubbleaero:chime_block"
+  },
+  "title": "Wind Chimes",
+  "description": "Play a Chime Block",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

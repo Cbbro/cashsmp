@@ -1,0 +1,26 @@
+{
+ "parent": "bubbleaero:bloom",
+ "display": {
+  "icon": {
+   "item": "bubbleaero:bubble_tea"
+  },
+  "title": "Tea Time",
+  "description": "Drink Bubble Tea",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:consume_item",
+   "conditions": {
+    "item": {
+     "items": [
+      "bubbleaero:bubble_tea"
+     ]
+    }
+   }
+  }
+ }
+}
