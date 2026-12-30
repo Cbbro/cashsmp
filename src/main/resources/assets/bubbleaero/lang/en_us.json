@@ -1,0 +1,21 @@
+{
+ "itemGroup.bubbleaero": "Bubble Aero",
+ "item.bubbleaero.bubble": "Bubble",
+ "item.bubbleaero.aqua_soda": "Aqua Soda",
+ "entity.bubbleaero.butterfly": "Blue Butterfly",
+ "item.bubbleaero.butterfly_spawn_egg": "Blue Butterfly Spawn Egg",
+ "entity.bubbleaero.sky_jelly": "Sky Jelly",
+ "item.bubbleaero.sky_jelly_spawn_egg": "Sky Jelly Spawn Egg",
+ "entity.bubbleaero.bubble_sprite": "Bubble Sprite",
+ "item.bubbleaero.bubble_sprite_spawn_egg": "Bubble Sprite Spawn Egg",
+ "block.bubbleaero.aero_grass": "Aero Grass",
+ "block.bubbleaero.glossy_tile": "Glossy Tile",
+ "block.bubbleaero.chrome_block": "Chrome Block",
+ "block.bubbleaero.tower_glass": "Tower Glass",
+ "block.bubbleaero.aqua_glass": "Aqua Glass",
+ "block.bubbleaero.jelly_lamp": "Jelly Lamp",
+ "block.bubbleaero.aero_console": "Aero Console",
+ "block.bubbleaero.cloud_block": "Cloud Block",
+ "block.bubbleaero.aero_log": "Aero Log",
+ "block.bubbleaero.aero_leaves": "Aero Leaves"
+}

@@ -1,0 +1,10 @@
+{
+ "type": "bubbleaero:aero",
+ "generator": {
+  "type": "bubbleaero:aero",
+  "biome_source": {
+   "type": "minecraft:fixed",
+   "biome": "bubbleaero:meadow"
+  }
+ }
+}

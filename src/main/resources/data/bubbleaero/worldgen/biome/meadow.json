@@ -1,0 +1,38 @@
+{
+ "has_precipitation": false,
+ "temperature": 0.8,
+ "downfall": 0.4,
+ "effects": {
+  "sky_color": 1997030,
+  "fog_color": 13496063,
+  "water_color": 2279400,
+  "water_fog_color": 683161,
+  "grass_color": 8380446,
+  "foliage_color": 6279216
+ },
+ "spawners": {
+  "ambient": [
+   {
+    "type": "bubbleaero:butterfly",
+    "weight": 10,
+    "minCount": 2,
+    "maxCount": 4
+   },
+   {
+    "type": "bubbleaero:sky_jelly",
+    "weight": 5,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "bubbleaero:bubble_sprite",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 3
+   }
+  ]
+ },
+ "spawn_costs": {},
+ "carvers": {},
+ "features": []
+}

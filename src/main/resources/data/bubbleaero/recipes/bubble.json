@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " G ",
+  "GWG",
+  " G "
+ ],
+ "key": {
+  "G": {
+   "item": "minecraft:glass"
+  },
+  "W": {
+   "item": "minecraft:water_bucket"
+  }
+ },
+ "result": {
+  "item": "bubbleaero:bubble"
+ }
+}
